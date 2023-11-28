@@ -29,7 +29,10 @@
 
 Диаграмма классов  
 ------
-![Диаграмма классов](https://github.com/tyapckindan/Sort/assets/117898240/cb109d75-5c44-4e8c-bb77-f3f13dc96ba9)
+![Диаграмма классов](https://github.com/tyapckindan/Sort/assets/117898240/cb109d75-5c44-4e8c-bb77-f3f13dc96ba9)  
+Макет приложения
+------
+![Макет приложения](https://github.com/tyapckindan/Sort/assets/117898240/ca9e7d62-1a48-4cb4-96e4-2d3e272104b0)
 
 
   
