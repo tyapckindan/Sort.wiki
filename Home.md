@@ -3,7 +3,8 @@
   
 **Содержание**  
 
-
+[Диаграмма вариантов использования](https://github.com/tyapckindan/Sort/wiki#диаграмма-вариантов-использования)  
+[Диаграмма классов](https://github.com/tyapckindan/Sort/wiki#диаграмма-классов)
 
 
 
