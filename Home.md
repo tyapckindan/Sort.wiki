@@ -12,7 +12,7 @@
   
 **Ссылки**  
 
-[Техническое задание](https://disk.yandex.com.am/i/YX9QtaqoPglm8w)
+[Техническое задание](https://github.com/tyapckindan/Sort/blob/master/ТЗ.docx)
 
 
 
