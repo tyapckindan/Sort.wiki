@@ -1,1 +1,0 @@
-[Техническое задание](https://disk.yandex.com.am/i/YX9QtaqoPglm8w)
