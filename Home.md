@@ -5,7 +5,14 @@
 
 [Функциональные требования](https://github.com/tyapckindan/Sort/wiki#функциональные-требования)  
 [Диаграмма вариантов использования](https://github.com/tyapckindan/Sort/wiki#диаграмма-вариантов-использования)  
-[Диаграмма классов](https://github.com/tyapckindan/Sort/wiki#диаграмма-классов)
+[Диаграмма классов](https://github.com/tyapckindan/Sort/wiki#диаграмма-классов)  
+[Макет приложения](https://github.com/tyapckindan/Sort/wiki#диаграмма-классов)  
+[Макет сайта](https://github.com/tyapckindan/Sort/wiki#диаграмма-классов)  
+[Руководство пользователя](https://github.com/tyapckindan/Sort/wiki#руководство-пользователя)
+  
+**Ссылки**  
+
+[Техническое задание](https://disk.yandex.com.am/i/YX9QtaqoPglm8w)
 
 
 
